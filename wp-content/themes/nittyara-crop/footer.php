@@ -29,8 +29,8 @@ $wa_product_context = is_singular( 'al_product' ) ? get_the_title() : '';
 				</p>
 				<p style="font-size:0.9rem;color:#DCE7D4;margin:0 0 14px;">
 					<?php echo $is_mr
-						? 'नित्यारा क्रॉप सोल्युशन्स — व्हीएफपीसी लिमिटेड (विठ्ठूराया फार्मर प्रोड्युसर कंपनी लिमिटेड) द्वारे निर्मित व विपणन केलेली उच्च दर्जाची पीक पोषण व सेंद्रिय-जैविक खते.'
-						: 'Manufactured & marketed by VFPC Limited (Vitthuraya Farmer Producer Company Limited), empowering farmers across Maharashtra & India with high-purity crop nutrition and microbial soil care.'; ?>
+						? 'नित्यारा क्रॉप सोल्युशन्स द्वारे निर्मित व विपणन केलेली उच्च दर्जाची पीक पोषण व सेंद्रिय-जैविक खते.'
+						: 'Manufactured & marketed by Nittyara Crop Solutions, empowering farmers across Maharashtra & India with high-purity crop nutrition and microbial soil care.'; ?>
 				</p>
 				<a class="nittyara-btn nittyara-btn-gold" href="<?php echo esc_url( nittyara_brochure_url() ); ?>" target="_blank" rel="noopener" download>
 					&#128196; <?php echo esc_html( nittyara_t( 'download_brochure' ) ); ?>
@@ -72,18 +72,17 @@ $wa_product_context = is_singular( 'al_product' ) ? get_the_title() : '';
 			</div>
 
 			<div>
-				<h4><?php echo $is_mr ? 'संपर्क माहिती (VFPC Limited)' : 'Contact VFPC Limited'; ?></h4>
+				<h4><?php echo $is_mr ? 'संपर्क माहिती (Nittyara Crop Solutions)' : 'Contact Nittyara Crop Solutions'; ?></h4>
 				<p style="font-size:0.9rem;margin:0 0 8px;">
 					<strong><?php echo esc_html( nittyara_t( 'office_address_label' ) ); ?>:</strong><br/>
-					A-80, Shendra Five Star MIDC, Chhatrapati Sambhajinagar, Maharashtra<br/>
-					Flat No. 302 Green Height, Kanchanwadi, Paithan Road, Chh. Sambhajinagar
+					<?php echo esc_html( NITTYARA_ADDRESS ); ?><br/>
 				</p>
 				<p style="font-size:0.9rem;margin:0 0 8px;">
 					<strong><?php echo esc_html( nittyara_t( 'factory_address_label' ) ); ?>:</strong><br/>
-					Gut No. 341, Watur, Dist. Jalna, Maharashtra
+					<?php echo esc_html( NITTYARA_MANUFACTURING_ADDRESS ); ?><br/>
 				</p>
 				<p style="font-size:0.9rem;margin:0 0 8px;">
-					<strong><?php echo esc_html( nittyara_t( 'customer_care' ) ); ?>:</strong> <a href="tel:02402481001"><?php echo esc_html( NITTYARA_CARE_PHONE ); ?></a><br/>
+					<strong><?php echo esc_html( nittyara_t( 'customer_care' ) ); ?>:</strong> <a href="tel:<?php echo esc_html( NITTYARA_CARE_PHONE_NUMBER ); ?>"><?php echo esc_html( NITTYARA_CARE_PHONE ); ?></a><br/>
 					<strong>WhatsApp:</strong> <a href="<?php echo esc_url( nittyara_whatsapp_url() ); ?>" target="_blank" rel="noopener"><?php echo esc_html( NITTYARA_WHATSAPP_DISPLAY ); ?></a><br/>
 					<strong>Email:</strong> <a href="mailto:<?php echo esc_attr( NITTYARA_EMAIL ); ?>"><?php echo esc_html( NITTYARA_EMAIL ); ?></a>
 				</p>
@@ -96,7 +95,7 @@ $wa_product_context = is_singular( 'al_product' ) ? get_the_title() : '';
 
 		<div class="nittyara-footer-bottom">
 			<div>
-				&copy; <?php echo esc_html( wp_date( 'Y' ) ); ?> <strong>Nittyara Crop Solutions</strong> &mdash; <?php echo esc_html( nittyara_t( 'company_full' ) ); ?>.
+				&copy; <?php echo esc_html( wp_date( 'Y' ) ); ?> <strong>Nittyara Crop Solutions</strong>.
 			</div>
 			<div>
 				<a href="<?php echo esc_url( nittyara_page_url( 'privacy-policy' ) ); ?>"><?php echo $is_mr ? 'गोपनीयता धोरण' : 'Privacy Policy'; ?></a> &nbsp;|&nbsp;
@@ -122,8 +121,8 @@ $wa_product_context = is_singular( 'al_product' ) ? get_the_title() : '';
 		<a href="<?php echo esc_url( nittyara_whatsapp_url( $is_mr ? 'नमस्कार, मला माझ्या पिकासाठी खतांचे मार्गदर्शन हवे आहे.' : 'Hello Nittyara, I need crop nutrition & product guidance.' ) ); ?>" target="_blank" rel="noopener">
 			&#128172; <?php echo $is_mr ? 'सर्वसाधारण / पीक चौकशी' : 'General / Crop Nutrition Enquiry'; ?>
 		</a>
-		<a href="tel:02402481001">
-			&#128222; <?php echo esc_html( nittyara_t( 'call_us' ) ); ?> (0240-2481001)
+		<a href="tel:<?php echo esc_html( NITTYARA_CARE_PHONE_NUMBER ); ?>">
+			&#128222; <?php echo esc_html( nittyara_t( 'call_us' ) ); ?> (<?php echo esc_html( NITTYARA_CARE_PHONE ); ?>)
 		</a>
 	</div>
 	<button type="button" id="nittyara-wa-trigger" class="nittyara-wa-trigger" aria-expanded="false" aria-controls="nittyara-wa-menu">

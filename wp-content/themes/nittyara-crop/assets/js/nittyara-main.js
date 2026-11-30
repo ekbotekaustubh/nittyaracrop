@@ -257,7 +257,7 @@
 			.catch(function () {
 				btn.disabled = false;
 				feedback.className = 'nittyara-form-feedback is-error';
-				feedback.textContent = 'Network error. Please contact us on WhatsApp (+91 9561555173).';
+				feedback.textContent = 'Network error. Please contact us on WhatsApp (+91 9511918695).';
 			});
 		});
 	});

@@ -66,7 +66,7 @@ add_filter( 'body_class', function ( $classes ) {
 function nittyara_language_switcher() {
 	$current = function_exists( 'nittyara_lang' ) ? nittyara_lang() : 'en';
 	$en_url  = home_url( '/' );
-	$mr_url  = home_url( '/index.php/mr/' );
+	$mr_url  = home_url( '/mr/' );
 
 	if ( function_exists( 'pll_the_languages' ) ) {
 		$langs = pll_the_languages( array( 'raw' => 1 ) );

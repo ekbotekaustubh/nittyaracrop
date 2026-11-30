@@ -114,7 +114,7 @@ $slides = array(
 			<p>
 				<?php echo $is_mr
 					? 'व्हीएफपीसी लिमिटेड (विठ्ठूराया फार्मर प्रोड्युसर कंपनी लिमिटेड) तर्फे भारतीय शेतकऱ्यांसाठी आधुनिक पाण्यात विरघळणारी खते, जिवाणू संवर्धके, सूक्ष्म अन्नद्रव्ये आणि सेंद्रिय निविष्ठांची निर्मिती व पुरवठा केला जातो.'
-					: 'Manufactured and marketed by VFPC Limited (Vitthuraya Farmer Producer Company Limited), Nittyara delivers science-backed crop nutrition, live bio-fertilizers, and soil health solutions built for Indian farmers.'; ?>
+					: 'Manufactured and marketed by Nittyara Crop Solutions, Nittyara delivers science-backed crop nutrition, live bio-fertilizers, and soil health solutions built for Indian farmers.'; ?>
 			</p>
 		</div>
 

@@ -25,7 +25,7 @@ $home_link = $is_mr && function_exists( 'pll_home_url' ) ? pll_home_url( 'mr' ) 
 <div class="nittyara-topbar">
 	<div class="nittyara-container nittyara-topbar-inner">
 		<div class="nittyara-topbar-left">
-			<a href="tel:02402481001">
+			<a href="tel:<?php echo esc_html( NITTYARA_CARE_PHONE_NUMBER ); ?>">
 				<span>&#128222;</span>
 				<span><?php echo esc_html( nittyara_t( 'customer_care' ) ); ?>: <strong><?php echo esc_html( NITTYARA_CARE_PHONE ); ?></strong></span>
 			</a>

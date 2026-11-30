@@ -38,10 +38,6 @@ function nittyara_strings_map() {
 			'en' => 'Nittyara Crop Solutions',
 			'mr' => 'नित्यारा क्रॉप सोल्युशन्स',
 		),
-		'company_full'         => array(
-			'en' => 'VFPC Limited (Vitthuraya Farmer Producer Company Limited)',
-			'mr' => 'व्हीएफपीसी लिमिटेड (विठ्ठूराया फार्मर प्रोड्युसर कंपनी लिमिटेड)',
-		),
 		'tagline'              => array(
 			'en' => 'Nurturing Crop, Empowering Farmer, Revitalizing Soil',
 			'mr' => 'पीक संवर्धन, शेतकरी सक्षमीकरण, मातीचे पुनरुज्जीवन',

@@ -60,7 +60,6 @@ $base_action   = nittyara_catalog_url();
 
 <section class="nittyara-catalog-hero">
 	<div class="nittyara-container">
-		<span class="nittyara-slide-eyebrow"><?php echo esc_html( nittyara_t( 'company_full' ) ); ?></span>
 		<h1><?php echo $is_mr ? 'नित्यारा उत्पादने कॅटलॉग' : 'Nittyara Product Catalog'; ?></h1>
 		<p style="max-width:740px;margin:0;color:#E6EFE2;">
 			<?php echo $is_mr

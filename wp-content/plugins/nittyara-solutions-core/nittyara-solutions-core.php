@@ -11,11 +11,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+define( 'NITTYARA_NAME', 'Nittyara Crop Solutions' );
 define( 'NITTYARA_CORE_DIR', plugin_dir_path( __FILE__ ) );
-define( 'NITTYARA_WHATSAPP_NUMBER', '919561555173' );
-define( 'NITTYARA_WHATSAPP_DISPLAY', '+91 9561555173' );
-define( 'NITTYARA_CARE_PHONE', '0240-2481001' );
-define( 'NITTYARA_EMAIL', 'vfpc13@gmail.com' );
+define( 'NITTYARA_WHATSAPP_NUMBER', '919511918695' );
+define( 'NITTYARA_WHATSAPP_DISPLAY', '+91-9511918695' );
+define( 'NITTYARA_CARE_PHONE_NUMBER', '+919511918695' );
+define( 'NITTYARA_CARE_PHONE', '+91-9511918695' );
+define( 'NITTYARA_EMAIL', 'niranjanbulls@gmail.com' );
+define( 'NITTYARA_ADDRESS', 'Plot No. 26, Auric City, Shendra MIDC, Chhatrapati Sambhajinagar 431154, Maharashtra, India');
+define( 'NITTYARA_MANUFACTURING_ADDRESS', 'Gut No. 341, Watur, Dist. Jalna, Maharashtra, India');
 
 require_once NITTYARA_CORE_DIR . 'includes/translations.php';
 require_once NITTYARA_CORE_DIR . 'includes/shortcodes.php';
@@ -469,21 +473,20 @@ add_action( 'wp_head', function () {
 		'@context'     => 'https://schema.org',
 		'@type'        => 'Organization',
 		'name'         => 'Nittyara Crop Solutions',
-		'legalName'    => 'VFPC Limited (Vitthuraya Farmer Producer Company Limited)',
 		'url'          => home_url( '/' ),
 		'logo'         => nittyara_logo_url(),
 		'email'        => NITTYARA_EMAIL,
-		'telephone'    => '+91-240-2481001',
+		'telephone'    => '+91 9511918695',
 		'address'      => array(
 			'@type'           => 'PostalAddress',
-			'streetAddress'   => 'A-80, Shendra Five Star MIDC',
-			'addressLocality' => 'Chhatrapati Sambhajinagar',
+			'streetAddress'   => 'Plot No. 26, Auric City, Shendra MIDC',
+			'addressLocality' => 'Chhatrapati Sambhajinagar 431154',
 			'addressRegion'   => 'Maharashtra',
 			'addressCountry'  => 'IN',
 		),
 		'contactPoint' => array(
 			'@type'       => 'ContactPoint',
-			'telephone'   => '+91-9561555173',
+			'telephone'   => '+91-9511918695',
 			'contactType' => 'customer service',
 			'availableLanguage' => array( 'English', 'Marathi' ),
 		),
