@@ -1,0 +1,1191 @@
+/*
+Theme Name: Nittyara Crop Solutions
+Theme URI: https://www.nittyaracrop.in/
+Author: VFPC Limited / Nittyara Crop Solutions
+Description: Bilingual (English & Marathi) corporate & product catalog theme for Nittyara Crop Solutions (VFPC Limited). Built for eCommerce Product Catalog (Catalog-Only Mode) and Polylang.
+Version: 1.0.0
+Text Domain: nittyara-crop
+*/
+
+:root {
+	--n-green: #244F2F;
+	--n-green-dark: #1B3518;
+	--n-gold-olive: #7B7524;
+	--n-gold-sun: #E3B06E;
+	--n-gold-soft: #F0D798;
+	--n-leaf: #4B722D;
+	--n-field: #6F9148;
+	--n-water: #358EA9;
+	--n-sky: #97D4E3;
+	--n-mint: #D4E9E6;
+	--n-soil: #462C1E;
+	--n-soil-warm: #63482A;
+	--n-lotus: #E17F83;
+	--n-ivory: #FAFAF1;
+	--n-white: #FFFFFF;
+	--n-text: #1E2820;
+	--n-muted: #526155;
+	--n-border: #DCE5D8;
+	--n-radius: 14px;
+	--n-shadow: 0 8px 26px rgba(27, 53, 24, 0.08);
+	--n-shadow-lg: 0 16px 40px rgba(27, 53, 24, 0.13);
+	--n-font-heading: 'Trirong', 'Merriweather', Georgia, serif;
+	--n-font-body: 'Manrope', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+	--n-font-mr: 'Noto Sans Devanagari', 'Mukta', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	font-size: 16px;
+}
+
+body {
+	margin: 0;
+	background-color: var(--n-ivory);
+	color: var(--n-text);
+	font-family: var(--n-font-body);
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+html[lang^="mr"] body,
+body.nittyara-lang-mr {
+	font-family: var(--n-font-mr);
+	font-size: 16.5px;
+	line-height: 1.68;
+}
+
+html[lang^="mr"] h1,
+html[lang^="mr"] h2,
+html[lang^="mr"] h3,
+html[lang^="mr"] h4,
+body.nittyara-lang-mr h1,
+body.nittyara-lang-mr h2,
+body.nittyara-lang-mr h3,
+body.nittyara-lang-mr h4 {
+	font-family: var(--n-font-mr);
+	line-height: 1.38;
+}
+
+h1, h2, h3, h4, h5 {
+	font-family: var(--n-font-heading);
+	color: var(--n-green-dark);
+	margin-top: 0;
+	line-height: 1.25;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+a {
+	color: var(--n-green);
+	text-decoration: none;
+}
+
+a:hover {
+	color: var(--n-green-dark);
+}
+
+.nittyara-container {
+	width: 100%;
+	max-width: 1240px;
+	margin: 0 auto;
+	padding: 0 18px;
+}
+
+/* Buttons & Tap Targets (min 44x44px) */
+.nittyara-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 44px;
+	min-width: 44px;
+	padding: 10px 20px;
+	border-radius: 999px;
+	font-weight: 700;
+	font-size: 0.95rem;
+	cursor: pointer;
+	border: 2px solid transparent;
+	transition: transform 0.16s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+	text-align: center;
+}
+
+.nittyara-btn:active {
+	transform: scale(0.98);
+}
+
+.nittyara-btn-primary {
+	background-color: var(--n-green);
+	color: var(--n-white);
+}
+
+.nittyara-btn-primary:hover {
+	background-color: var(--n-green-dark);
+	color: var(--n-gold-soft);
+}
+
+.nittyara-btn-gold {
+	background-color: var(--n-gold-sun);
+	color: var(--n-green-dark);
+}
+
+.nittyara-btn-gold:hover {
+	background-color: var(--n-gold-soft);
+	color: var(--n-green-dark);
+}
+
+.nittyara-btn-outline {
+	background-color: transparent;
+	border-color: var(--n-green);
+	color: var(--n-green);
+}
+
+.nittyara-btn-outline:hover {
+	background-color: var(--n-green);
+	color: var(--n-white);
+}
+
+.nittyara-btn-whatsapp {
+	background-color: #1F7A3E;
+	color: var(--n-white);
+}
+
+.nittyara-btn-whatsapp:hover {
+	background-color: #165B2D;
+	color: var(--n-white);
+}
+
+/* Top Utility Bar */
+.nittyara-topbar {
+	background-color: var(--n-green-dark);
+	color: #F4F5EC;
+	font-size: 0.85rem;
+	padding: 6px 0;
+}
+
+.nittyara-topbar-inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.nittyara-topbar-left,
+.nittyara-topbar-right {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px;
+}
+
+.nittyara-topbar a {
+	color: #F4F5EC;
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	min-height: 36px;
+}
+
+.nittyara-topbar a:hover {
+	color: var(--n-gold-sun);
+}
+
+.nittyara-brochure-top {
+	background: rgba(227, 176, 110, 0.18);
+	border: 1px solid rgba(227, 176, 110, 0.55);
+	padding: 4px 12px;
+	border-radius: 999px;
+	font-weight: 600;
+}
+
+/* Language Switcher Pill */
+.nittyara-lang-pill {
+	display: inline-flex;
+	align-items: center;
+	background: rgba(255, 255, 255, 0.12);
+	border: 1px solid rgba(240, 215, 152, 0.5);
+	border-radius: 999px;
+	padding: 2px;
+}
+
+.nittyara-lang-pill a {
+	min-height: 36px;
+	padding: 4px 12px;
+	border-radius: 999px;
+	font-weight: 700;
+	font-size: 0.85rem;
+	color: #F4F5EC;
+}
+
+.nittyara-lang-pill a.is-active {
+	background-color: var(--n-gold-sun);
+	color: var(--n-green-dark);
+}
+
+/* Sticky Main Header */
+.nittyara-site-header {
+	position: sticky;
+	top: 0;
+	z-index: 900;
+	background: rgba(250, 250, 241, 0.97);
+	backdrop-filter: blur(8px);
+	border-bottom: 2px solid var(--n-gold-soft);
+	box-shadow: 0 4px 14px rgba(27, 53, 24, 0.06);
+}
+
+.nittyara-header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 8px 0;
+}
+
+.nittyara-brand-logo {
+	flex-shrink: 0;
+}
+
+.nittyara-brand-logo img {
+	height: 82px;
+	width: auto;
+	object-fit: contain;
+}
+
+.nittyara-main-nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	gap: 2px;
+}
+
+.nittyara-main-nav a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 8px 10px;
+	font-weight: 700;
+	font-size: 0.9rem;
+	color: var(--n-green-dark);
+	border-radius: 8px;
+}
+
+.nittyara-main-nav a:hover,
+.nittyara-main-nav li.current-menu-item > a,
+.nittyara-main-nav li.current_page_item > a {
+	background-color: var(--n-mint);
+	color: var(--n-green);
+}
+
+.nittyara-mobile-controls {
+	display: none;
+	align-items: center;
+	gap: 8px;
+}
+
+.nittyara-menu-toggle {
+	min-width: 44px;
+	min-height: 44px;
+	border: 2px solid var(--n-green);
+	background: var(--n-white);
+	color: var(--n-green);
+	border-radius: 10px;
+	font-size: 1.3rem;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* Mobile Drawer */
+.nittyara-mobile-drawer {
+	display: none;
+	background: var(--n-white);
+	border-top: 1px solid var(--n-mint);
+	padding: 16px 18px 24px;
+	box-shadow: var(--n-shadow-lg);
+}
+
+.nittyara-mobile-drawer.is-open {
+	display: block;
+}
+
+.nittyara-mobile-drawer ul {
+	list-style: none;
+	margin: 0 0 16px;
+	padding: 0;
+}
+
+.nittyara-mobile-drawer li a {
+	display: flex;
+	align-items: center;
+	min-height: 46px;
+	padding: 8px 12px;
+	font-weight: 700;
+	border-bottom: 1px solid #EEF2EB;
+	color: var(--n-green-dark);
+}
+
+/* Hero Slider */
+.nittyara-hero-section {
+	position: relative;
+	overflow: hidden;
+	background: linear-gradient(135deg, #1B3518 0%, #244F2F 55%, #358EA9 100%);
+	color: var(--n-white);
+}
+
+.nittyara-slider-track {
+	display: flex;
+	transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nittyara-slide {
+	flex: 0 0 100%;
+	min-height: 500px;
+	position: relative;
+	display: flex;
+	align-items: center;
+	padding: 46px 0 62px;
+}
+
+.nittyara-slide-grid {
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	gap: 32px;
+	align-items: center;
+}
+
+.nittyara-slide-eyebrow {
+	display: inline-block;
+	background: rgba(227, 176, 110, 0.22);
+	border: 1px solid var(--n-gold-sun);
+	color: var(--n-gold-soft);
+	font-weight: 700;
+	font-size: 0.85rem;
+	padding: 5px 14px;
+	border-radius: 999px;
+	margin-bottom: 14px;
+}
+
+.nittyara-slide h1,
+.nittyara-slide h2 {
+	color: var(--n-white);
+	font-size: clamp(1.85rem, 3.6vw, 3rem);
+	margin-bottom: 14px;
+}
+
+.nittyara-slide p {
+	font-size: 1.08rem;
+	color: #ECF3E8;
+	max-width: 600px;
+	margin-bottom: 24px;
+}
+
+.nittyara-slide-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.nittyara-slide-media {
+	background: rgba(255, 255, 255, 0.96);
+	border-radius: 20px;
+	padding: 14px;
+	box-shadow: var(--n-shadow-lg);
+	border: 3px solid var(--n-gold-soft);
+}
+
+.nittyara-slide-media img {
+	width: 100%;
+	max-height: 360px;
+	object-fit: contain;
+	border-radius: 12px;
+}
+
+.nittyara-slider-arrow {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 10;
+	width: 46px;
+	height: 46px;
+	border-radius: 50%;
+	border: 2px solid rgba(255, 255, 255, 0.45);
+	background: rgba(27, 53, 24, 0.65);
+	color: var(--n-white);
+	font-size: 1.4rem;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.nittyara-slider-arrow:hover {
+	background: var(--n-gold-sun);
+	color: var(--n-green-dark);
+	border-color: var(--n-gold-sun);
+}
+
+.nittyara-slider-prev { left: 14px; }
+.nittyara-slider-next { right: 14px; }
+
+.nittyara-slider-dots {
+	position: absolute;
+	bottom: 18px;
+	left: 50%;
+	transform: translateX(-50%);
+	display: flex;
+	gap: 10px;
+	z-index: 10;
+}
+
+.nittyara-slider-dot {
+	width: 12px;
+	height: 12px;
+	padding: 0;
+	border-radius: 999px;
+	border: none;
+	background: rgba(255, 255, 255, 0.45);
+	cursor: pointer;
+	transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.nittyara-slider-dot.is-active {
+	width: 30px;
+	background: var(--n-gold-sun);
+}
+
+/* Sections */
+.nittyara-section {
+	padding: 58px 0;
+}
+
+.nittyara-section-alt {
+	background-color: #F2F5E8;
+	border-top: 1px solid var(--n-border);
+	border-bottom: 1px solid var(--n-border);
+}
+
+.nittyara-section-mint {
+	background-color: #EBF4F2;
+	border-top: 1px solid var(--n-mint);
+	border-bottom: 1px solid var(--n-mint);
+}
+
+.nittyara-section-head {
+	text-align: center;
+	max-width: 760px;
+	margin: 0 auto 36px;
+}
+
+.nittyara-section-head .nittyara-eyebrow {
+	display: inline-block;
+	color: var(--n-gold-olive);
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	font-size: 0.82rem;
+	margin-bottom: 8px;
+}
+
+.nittyara-section-head h2 {
+	font-size: clamp(1.65rem, 2.8vw, 2.35rem);
+	margin-bottom: 10px;
+}
+
+.nittyara-section-head p {
+	color: var(--n-muted);
+	margin: 0;
+}
+
+/* Welcome & 3 Pillars */
+.nittyara-pillars-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 22px;
+	margin-top: 28px;
+}
+
+.nittyara-pillar-card {
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	padding: 26px 22px;
+	border: 1px solid var(--n-border);
+	border-top: 5px solid var(--n-green);
+	box-shadow: var(--n-shadow);
+}
+
+.nittyara-pillar-card.pillar-gold { border-top-color: var(--n-gold-olive); }
+.nittyara-pillar-card.pillar-soil { border-top-color: var(--n-soil); }
+
+.nittyara-pillar-icon {
+	width: 52px;
+	height: 52px;
+	border-radius: 12px;
+	background: var(--n-mint);
+	color: var(--n-green);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.5rem;
+	margin-bottom: 14px;
+}
+
+/* Category Grid */
+.nittyara-cat-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+
+.nittyara-cat-card {
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	padding: 20px;
+	border: 1px solid var(--n-mint);
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	box-shadow: var(--n-shadow);
+	transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.nittyara-cat-card:hover {
+	transform: translateY(-3px);
+	border-color: var(--n-green);
+}
+
+.nittyara-cat-thumb {
+	width: 84px;
+	height: 84px;
+	flex: 0 0 84px;
+	border-radius: 12px;
+	background: var(--n-ivory);
+	padding: 6px;
+	object-fit: contain;
+	border: 1px solid var(--n-gold-soft);
+}
+
+/* Product Cards Grid */
+.nittyara-product-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 22px;
+}
+
+.nittyara-product-card {
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	border: 1px solid var(--n-border);
+	box-shadow: var(--n-shadow);
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nittyara-product-card:hover {
+	transform: translateY(-4px);
+	box-shadow: var(--n-shadow-lg);
+}
+
+.nittyara-card-media {
+	position: relative;
+	background: #FBFBF6;
+	padding: 16px;
+	height: 235px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-bottom: 1px solid #EEF2EA;
+}
+
+.nittyara-card-media img {
+	max-height: 205px;
+	width: auto;
+	object-fit: contain;
+}
+
+.nittyara-badge-row {
+	position: absolute;
+	top: 12px;
+	left: 12px;
+	right: 12px;
+	display: flex;
+	justify-content: space-between;
+	gap: 6px;
+	pointer-events: none;
+}
+
+.nittyara-pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 0.76rem;
+	font-weight: 800;
+	line-height: 1.2;
+}
+
+.nittyara-pill-cat { background: var(--n-mint); color: var(--n-green-dark); }
+.nittyara-pill-lotus { background: var(--n-lotus); color: var(--n-white); }
+.nittyara-pill-gold { background: var(--n-gold-soft); color: var(--n-soil); }
+.nittyara-pill-water { background: var(--n-sky); color: #123D4B; }
+.nittyara-pill-leaf { background: #DCEAC9; color: var(--n-green-dark); }
+
+.nittyara-card-body {
+	padding: 18px;
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+}
+
+.nittyara-card-body h3 {
+	font-size: 1.16rem;
+	margin-bottom: 6px;
+}
+
+.nittyara-mrp-tag {
+	display: inline-block;
+	background: var(--n-gold-soft);
+	color: var(--n-soil);
+	font-weight: 800;
+	font-size: 0.9rem;
+	padding: 4px 10px;
+	border-radius: 8px;
+	margin-bottom: 10px;
+}
+
+.nittyara-card-excerpt {
+	font-size: 0.92rem;
+	color: var(--n-muted);
+	margin: 0 0 16px;
+	flex: 1;
+}
+
+.nittyara-card-actions {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+}
+
+.nittyara-card-actions .nittyara-btn {
+	padding: 8px 10px;
+	font-size: 0.85rem;
+}
+
+/* Trust & Science Section */
+.nittyara-trust-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 18px;
+	margin-bottom: 34px;
+}
+
+.nittyara-trust-box {
+	background: var(--n-white);
+	padding: 20px;
+	border-radius: var(--n-radius);
+	border: 1px solid var(--n-mint);
+	box-shadow: var(--n-shadow);
+}
+
+.nittyara-science-grid {
+	display: grid;
+	grid-template-columns: 1.1fr 0.9fr;
+	gap: 24px;
+}
+
+.nittyara-science-card {
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	padding: 24px;
+	border: 1px solid var(--n-gold-soft);
+	box-shadow: var(--n-shadow);
+}
+
+.nittyara-nutrient-pills {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 16px 0;
+}
+
+.nittyara-nutrient-btn {
+	min-width: 44px;
+	min-height: 44px;
+	border-radius: 10px;
+	border: 2px solid var(--n-border);
+	background: var(--n-ivory);
+	color: var(--n-green-dark);
+	font-weight: 800;
+	cursor: pointer;
+}
+
+.nittyara-nutrient-btn.is-active {
+	background: var(--n-green);
+	border-color: var(--n-green);
+	color: var(--n-white);
+}
+
+.nittyara-mulder-panel {
+	background: #F6F8F2;
+	border-radius: 12px;
+	padding: 16px;
+	border-left: 4px solid var(--n-water);
+}
+
+.nittyara-ph-bar {
+	display: grid;
+	grid-template-columns: repeat(6, 1fr);
+	border-radius: 10px;
+	overflow: hidden;
+	color: var(--n-white);
+	font-weight: 800;
+	font-size: 0.8rem;
+	text-align: center;
+	margin: 16px 0;
+}
+
+.nittyara-ph-bar span { padding: 8px 4px; }
+
+#nittyara-ph-slider {
+	width: 100%;
+	accent-color: var(--n-green);
+	height: 36px;
+}
+
+.nittyara-ph-advice {
+	background: var(--n-mint);
+	border-radius: 10px;
+	padding: 14px;
+	margin-top: 10px;
+	color: var(--n-green-dark);
+	font-weight: 600;
+}
+
+/* Crop Solutions */
+.nittyara-crops-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 18px;
+}
+
+.nittyara-crop-card {
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	overflow: hidden;
+	border: 1px solid var(--n-border);
+	box-shadow: var(--n-shadow);
+	display: flex;
+	flex-direction: column;
+}
+
+.nittyara-crop-card img {
+	height: 170px;
+	width: 100%;
+	object-fit: cover;
+}
+
+.nittyara-crop-card-body {
+	padding: 16px;
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+/* Catalog Filter Bar */
+.nittyara-catalog-hero {
+	background: linear-gradient(135deg, var(--n-green-dark), var(--n-green));
+	color: var(--n-white);
+	padding: 36px 0;
+}
+
+.nittyara-catalog-hero h1 {
+	color: var(--n-white);
+	margin-bottom: 8px;
+}
+
+.nittyara-filter-bar {
+	background: var(--n-white);
+	border: 1px solid var(--n-gold-soft);
+	border-radius: var(--n-radius);
+	padding: 18px;
+	margin: -26px auto 28px;
+	box-shadow: var(--n-shadow-lg);
+	position: relative;
+	z-index: 5;
+}
+
+.nittyara-filter-grid {
+	display: grid;
+	grid-template-columns: 1.5fr 1fr 1fr 1fr auto;
+	gap: 10px;
+	align-items: center;
+}
+
+.nittyara-filter-grid input,
+.nittyara-filter-grid select,
+.nittyara-enquiry-form input,
+.nittyara-enquiry-form select,
+.nittyara-enquiry-form textarea {
+	width: 100%;
+	min-height: 44px;
+	padding: 10px 12px;
+	border: 1px solid #C6D3C1;
+	border-radius: 10px;
+	font-family: inherit;
+	font-size: 0.95rem;
+	background: var(--n-white);
+	color: var(--n-text);
+}
+
+/* Single Product Page */
+.nittyara-single-product-grid {
+	display: grid;
+	grid-template-columns: 0.95fr 1.05fr;
+	gap: 32px;
+	align-items: start;
+}
+
+.nittyara-gallery-box {
+	background: var(--n-white);
+	border: 1px solid var(--n-border);
+	border-radius: var(--n-radius);
+	padding: 18px;
+	box-shadow: var(--n-shadow);
+}
+
+.nittyara-gallery-main {
+	width: 100%;
+	max-height: 420px;
+	object-fit: contain;
+	margin: 0 auto;
+}
+
+.nittyara-gallery-thumbs {
+	display: flex;
+	gap: 10px;
+	margin-top: 12px;
+	flex-wrap: wrap;
+}
+
+.nittyara-gallery-thumb {
+	width: 72px;
+	height: 72px;
+	object-fit: contain;
+	border: 2px solid var(--n-border);
+	border-radius: 8px;
+	padding: 4px;
+	cursor: pointer;
+	background: var(--n-ivory);
+}
+
+.nittyara-gallery-thumb.is-active {
+	border-color: var(--n-green);
+}
+
+.nittyara-spec-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	overflow: hidden;
+	box-shadow: var(--n-shadow);
+	margin: 18px 0;
+}
+
+.nittyara-spec-table th,
+.nittyara-spec-table td {
+	padding: 12px 14px;
+	border-bottom: 1px solid #EAEFE6;
+	text-align: left;
+	vertical-align: top;
+}
+
+.nittyara-spec-table th {
+	width: 34%;
+	background: #F4F7EE;
+	color: var(--n-green-dark);
+	font-weight: 700;
+}
+
+.nittyara-detail-panels {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 20px;
+	margin: 28px 0;
+}
+
+.nittyara-detail-box {
+	background: var(--n-white);
+	border: 1px solid var(--n-border);
+	border-radius: var(--n-radius);
+	padding: 20px;
+	box-shadow: var(--n-shadow);
+}
+
+/* WSF & Bacteria Reference Tables */
+.nittyara-wsf-tables,
+.nittyara-bio-ref-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	margin-top: 24px;
+}
+
+.nittyara-bio-ref-grid {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.nittyara-wsf-card,
+.nittyara-bio-ref-card {
+	background: var(--n-white);
+	border-radius: var(--n-radius);
+	padding: 20px;
+	border: 1px solid var(--n-border);
+	box-shadow: var(--n-shadow);
+}
+
+.nittyara-grade-list,
+.nittyara-bio-list {
+	list-style: none;
+	margin: 12px 0 0;
+	padding: 0;
+}
+
+.nittyara-grade-list li,
+.nittyara-bio-list li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 8px 0;
+	border-bottom: 1px dashed #E2E9DD;
+	font-size: 0.92rem;
+}
+
+.nittyara-grade-list li a {
+	font-size: 0.8rem;
+	font-weight: 700;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: var(--n-mint);
+	color: var(--n-green-dark);
+	white-space: nowrap;
+}
+
+/* Forms */
+.nittyara-enquiry-form {
+	background: var(--n-white);
+	padding: 24px;
+	border-radius: var(--n-radius);
+	border: 1px solid var(--n-gold-soft);
+	box-shadow: var(--n-shadow);
+}
+
+.nittyara-form-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 14px;
+}
+
+.nittyara-field-full {
+	grid-column: 1 / -1;
+}
+
+.nittyara-field label {
+	display: block;
+	font-weight: 700;
+	font-size: 0.88rem;
+	margin-bottom: 5px;
+	color: var(--n-green-dark);
+}
+
+.nittyara-form-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.nittyara-form-feedback {
+	margin-top: 12px;
+	font-weight: 700;
+}
+
+.nittyara-form-feedback.is-success { color: var(--n-green); }
+.nittyara-form-feedback.is-error { color: #B71C1C; }
+
+/* Footer */
+.nittyara-site-footer {
+	background: var(--n-green-dark);
+	color: #EBF0E5;
+	padding: 50px 0 24px;
+	border-top: 4px solid var(--n-gold-sun);
+}
+
+.nittyara-footer-grid {
+	display: grid;
+	grid-template-columns: 1.3fr 0.9fr 0.9fr 1.2fr;
+	gap: 28px;
+	margin-bottom: 32px;
+}
+
+.nittyara-site-footer h4 {
+	color: var(--n-gold-soft);
+	font-size: 1.05rem;
+	margin-bottom: 14px;
+}
+
+.nittyara-site-footer a {
+	color: #DCE7D4;
+}
+
+.nittyara-site-footer a:hover {
+	color: var(--n-gold-sun);
+}
+
+.nittyara-footer-logo {
+	background: var(--n-ivory);
+	padding: 10px 14px;
+	border-radius: 12px;
+	display: inline-block;
+	margin-bottom: 12px;
+}
+
+.nittyara-footer-logo img {
+	height: 76px;
+	width: auto;
+}
+
+.nittyara-footer-links {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.nittyara-footer-links li {
+	margin-bottom: 8px;
+}
+
+.nittyara-footer-bottom {
+	border-top: 1px solid rgba(255, 255, 255, 0.14);
+	padding-top: 18px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 12px;
+	font-size: 0.88rem;
+}
+
+/* Persistent Floating WhatsApp */
+.nittyara-wa-float {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+	z-index: 999;
+}
+
+.nittyara-wa-trigger {
+	min-height: 54px;
+	padding: 10px 18px;
+	border-radius: 999px;
+	border: 2px solid var(--n-white);
+	background: #1F7A3E;
+	color: var(--n-white);
+	font-weight: 800;
+	font-size: 0.95rem;
+	box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.nittyara-wa-menu {
+	display: none;
+	position: absolute;
+	right: 0;
+	bottom: 64px;
+	width: 280px;
+	background: var(--n-white);
+	border-radius: 16px;
+	padding: 14px;
+	border: 1px solid var(--n-mint);
+	box-shadow: var(--n-shadow-lg);
+}
+
+.nittyara-wa-menu.is-open {
+	display: block;
+}
+
+.nittyara-wa-menu a {
+	display: flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 8px 12px;
+	border-radius: 10px;
+	font-weight: 700;
+	color: var(--n-green-dark);
+	margin-bottom: 6px;
+	background: #F4F8F2;
+}
+
+.nittyara-wa-menu a:hover {
+	background: var(--n-mint);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+	.nittyara-main-nav { display: none; }
+	.nittyara-mobile-controls { display: flex; }
+	.nittyara-slide-grid,
+	.nittyara-science-grid,
+	.nittyara-single-product-grid,
+	.nittyara-footer-grid,
+	.nittyara-wsf-tables,
+	.nittyara-filter-grid {
+		grid-template-columns: 1fr;
+	}
+	.nittyara-trust-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.nittyara-product-grid,
+	.nittyara-cat-grid,
+	.nittyara-crops-grid,
+	.nittyara-pillars-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 640px) {
+	.nittyara-topbar-left { display: none; }
+	.nittyara-brand-logo img { height: 62px; }
+	.nittyara-product-grid,
+	.nittyara-cat-grid,
+	.nittyara-crops-grid,
+	.nittyara-pillars-grid,
+	.nittyara-trust-grid,
+	.nittyara-detail-panels,
+	.nittyara-bio-ref-grid,
+	.nittyara-form-grid {
+		grid-template-columns: 1fr;
+	}
+	.nittyara-slide {
+		min-height: auto;
+		padding: 28px 0 54px;
+	}
+	.nittyara-slider-arrow { display: none; }
+}
