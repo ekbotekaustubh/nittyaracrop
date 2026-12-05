@@ -19,7 +19,7 @@ $is_mr = nittyara_is_mr();
 			<div class="nittyara-pillar-card">
 				<span class="nittyara-pill nittyara-pill-cat">MRC License</span>
 				<h3 style="margin-top:10px;">LCFWD2024020020</h3>
-				<p><?php echo $is_mr ? 'महाराष्ट्र राज्य खत नोंदणी व विपणन परवाना (MRC) — व्हीएफपीसी लिमिटेड.' : 'Verified Manufacturing & Marketing Registration Certificate printed on Nittyara bio-fertilizer & micronutrient labels.'; ?></p>
+				<p><?php echo $is_mr ? 'महाराष्ट्र राज्य खत नोंदणी व विपणन परवाना (MRC) — नित्यारा क्रॉप सोल्युशन्स.' : 'Verified Manufacturing & Marketing Registration Certificate printed on Nittyara bio-fertilizer & micronutrient labels.'; ?></p>
 			</div>
 			<div class="nittyara-pillar-card pillar-gold">
 				<span class="nittyara-pill nittyara-pill-gold">DRC License</span>

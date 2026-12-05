@@ -1,6 +1,6 @@
 <?php
 /**
- * Site Footer with dynamic EN/MR logo, verified VFPC Limited addresses, quick links & floating WhatsApp.
+ * Site Footer with dynamic EN/MR logo, verified Nittyara Crop Solutions addresses, quick links & floating WhatsApp.
  *
  * @package NittyaraCrop
  */

@@ -14,7 +14,7 @@ $is_mr = nittyara_is_mr();
 
 $slides = array(
 	array(
-		'eyebrow' => $is_mr ? 'व्हीएफपीसी लिमिटेड (VFPC Limited)' : 'VFPC Limited • Maharashtra & India',
+		'eyebrow' => $is_mr ? 'नित्यारा क्रॉप सोल्युशन्स' : 'Nittyara Crop Solutions',
 		'title'   => $is_mr ? 'पीक संवर्धन, शेतकरी सक्षमीकरण, मातीचे पुनरुज्जीवन' : 'Nurturing Crop, Empowering Farmer, Revitalizing Soil',
 		'desc'    => $is_mr
 			? 'निरोगी पिके, मजबूत शेतकरी आणि सुपीक मातीसाठी ९९.७% शुद्ध पाण्यात विरघळणारी खते व ५x१०^८ CFU/ml जिवंत जिवाणू संवर्धके.'
@@ -113,7 +113,7 @@ $slides = array(
 			<h2><?php echo $is_mr ? 'नित्यारा क्रॉप सोल्युशन्समध्ये स्वागत आहे' : 'Welcome to Nittyara Crop Solutions'; ?></h2>
 			<p>
 				<?php echo $is_mr
-					? 'व्हीएफपीसी लिमिटेड (विठ्ठूराया फार्मर प्रोड्युसर कंपनी लिमिटेड) तर्फे भारतीय शेतकऱ्यांसाठी आधुनिक पाण्यात विरघळणारी खते, जिवाणू संवर्धके, सूक्ष्म अन्नद्रव्ये आणि सेंद्रिय निविष्ठांची निर्मिती व पुरवठा केला जातो.'
+					? 'नित्यारा क्रॉप सोल्युशन्स तर्फे भारतीय शेतकऱ्यांसाठी आधुनिक पाण्यात विरघळणारी खते, जिवाणू संवर्धके, सूक्ष्म अन्नद्रव्ये आणि सेंद्रिय निविष्ठांची निर्मिती व पुरवठा केला जातो.'
 					: 'Manufactured and marketed by Nittyara Crop Solutions, Nittyara delivers science-backed crop nutrition, live bio-fertilizers, and soil health solutions built for Indian farmers.'; ?>
 			</p>
 		</div>
@@ -127,7 +127,7 @@ $slides = array(
 			<div class="nittyara-pillar-card pillar-gold">
 				<div class="nittyara-pillar-icon" style="background:#F0D798;color:#462C1E;">&#129309;</div>
 				<h3><?php echo $is_mr ? 'शेतकरी सक्षमीकरण (Farmer Empowerment)' : 'Farmer Empowerment'; ?></h3>
-				<p><?php echo $is_mr ? 'शेतकऱ्यांच्या कंपनीकडून थेट परवडणारे दर, तांत्रिक कृषी मार्गदर्शन आणि मराठीतून सोपी वापर माहिती.' : 'Transparent pricing, reliable agronomy advisory, and farmer-first support across Maharashtra and India through VFPC Limited.'; ?></p>
+				<p><?php echo $is_mr ? 'शेतकऱ्यांच्या कंपनीकडून थेट परवडणारे दर, तांत्रिक कृषी मार्गदर्शन आणि मराठीतून सोपी वापर माहिती.' : 'Transparent pricing, reliable agronomy advisory, and farmer-first support across Maharashtra and India through Nittyara Crop Solutions.'; ?></p>
 			</div>
 			<div class="nittyara-pillar-card pillar-soil">
 				<div class="nittyara-pillar-icon" style="background:#EFE6DD;color:#462C1E;">&#127757;</div>
@@ -376,7 +376,7 @@ $slides = array(
 					<p style="margin:0 0 12px;">
 						<?php echo $is_mr
 							? 'नित्यारा उत्पादने वापरलेल्या शेतकऱ्यांचे खरे अनुभव येथे प्रकाशित केले जातात. तुमचा शेतातील अनुभव व्हॉट्सॲपवर शेअर करा!'
-							: 'We publish only genuine, verified farmer experiences from Maharashtra & India. Share your field results with VFPC Limited on WhatsApp.'; ?>
+							: 'We publish only genuine, verified farmer experiences from Maharashtra & India. Share your field results with Nittyara Crop Solutions on WhatsApp.'; ?>
 					</p>
 					<a class="nittyara-btn nittyara-btn-whatsapp" target="_blank" rel="noopener" href="<?php echo esc_url( nittyara_whatsapp_url( $is_mr ? 'नमस्कार नित्यारा, मला माझ्या पिकाचा अनुभव व फोटो शेअर करायचे आहेत.' : 'Hello Nittyara, I would like to share my field experience and crop feedback.' ) ); ?>">
 						<?php echo $is_mr ? 'तुमचा अनुभव शेअर करा' : 'Share Your Field Feedback'; ?>

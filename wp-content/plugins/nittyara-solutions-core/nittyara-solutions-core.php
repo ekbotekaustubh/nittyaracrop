@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: Nittyara Solutions Core
- * Description: Core bilingual catalog extensions, Crop & Application Method filters, Farmer/Dealer Enquiry Manager, Mulder's Chart & Schema for Nittyara Crop Solutions (VFPC Limited).
+ * Description: Core bilingual catalog extensions, Crop & Application Method filters, Farmer/Dealer Enquiry Manager, Mulder's Chart & Schema for Nittyara Crop Solutions.
  * Version: 1.0.0
- * Author: Nittyara Crop Solutions / VFPC Limited
+ * Author: Nittyara Crop Solutions
  * Text Domain: nittyara-solutions
  */
 
@@ -456,13 +456,13 @@ function nittyara_handle_enquiry_ajax() {
 		update_post_meta( $post_id, $k, $v );
 	}
 
-	// Send notification email to VFPC Limited (non-blocking if local mail isn't configured).
+	// Send notification email to Nittyara (non-blocking if local mail isn't configured).
 	$body = "New Nittyara Enquiry:\nName: {$full_name}\nMobile: {$mobile}\nLocation: {$village}, {$state}\nType: {$type}\nCrop: {$crop}\nProduct: {$product}\nMessage: {$message}";
 	@wp_mail( NITTYARA_EMAIL, 'Nittyara Website Enquiry: ' . $full_name, $body );
 
 	$ok_msg = 'mr' === $lang
 		? 'धन्यवाद! तुमची चौकशी नोंदवली आहे. आमची कृषी टीम लवकरच संपर्क साधेल.'
-		: 'Thank you! Your enquiry has been recorded. Our VFPC Limited team will contact you shortly.';
+		: 'Thank you! Your enquiry has been recorded. Our Nittyara team will contact you shortly.';
 	wp_send_json_success( array( 'message' => $ok_msg ) );
 }
 add_action( 'wp_ajax_nittyara_submit_enquiry', 'nittyara_handle_enquiry_ajax' );
@@ -528,7 +528,7 @@ add_action( 'wp_head', function () {
 			),
 			'manufacturer'=> array(
 				'@type' => 'Organization',
-				'name'  => 'VFPC Limited',
+				'name'  => 'Nittyara Crop Solutions',
 			),
 			'url'         => get_permalink( $pid ),
 		);
