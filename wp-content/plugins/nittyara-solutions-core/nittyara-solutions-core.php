@@ -56,9 +56,29 @@ function nittyara_brochure_url() {
  */
 function nittyara_logo_url() {
 	return nittyara_is_mr()
-		? nittyara_media_url( 'logo-marathi_optimized_1000.png' )
-		: nittyara_media_url( 'logo-english_optimized_1000.png' );
+		? nittyara_media_url( 'nittyara_logo_marathi.png' )
+		: nittyara_media_url( 'nittyara_logo.png' );
 }
+
+/**
+ * Outputs favicon and touch-icon link tags when no custom WP Site Icon is set.
+ */
+function nittyara_output_favicons() {
+	if ( function_exists( 'has_site_icon' ) && has_site_icon() ) {
+		return;
+	}
+	$ico     = home_url( '/favicon.ico' );
+	$icon32  = nittyara_media_url( 'nittyara-favicon-32.png' );
+	$icon192 = nittyara_media_url( 'nittyara-favicon-192.png' );
+	$apple   = nittyara_media_url( 'nittyara-favicon-180.png' );
+	echo '<link rel="icon" href="' . esc_url( $ico ) . '" sizes="any" />' . "\n";
+	echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( $icon32 ) . '" />' . "\n";
+	echo '<link rel="icon" type="image/png" sizes="192x192" href="' . esc_url( $icon192 ) . '" />' . "\n";
+	echo '<link rel="apple-touch-icon" sizes="180x180" href="' . esc_url( $apple ) . '" />' . "\n";
+}
+add_action( 'wp_head', 'nittyara_output_favicons', 5 );
+add_action( 'admin_head', 'nittyara_output_favicons', 5 );
+add_action( 'login_head', 'nittyara_output_favicons', 5 );
 
 /**
  * Resolves a page URL in the active Polylang language by English page slug.
