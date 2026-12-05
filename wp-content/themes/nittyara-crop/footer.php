@@ -29,8 +29,8 @@ $wa_product_context = is_singular( 'al_product' ) ? get_the_title() : '';
 				</p>
 				<p style="font-size:0.9rem;color:#DCE7D4;margin:0 0 14px;">
 					<?php echo $is_mr
-						? 'नित्यारा क्रॉप सोल्युशन्स द्वारे निर्मित व विपणन केलेली उच्च दर्जाची पीक पोषण व सेंद्रिय-जैविक खते.'
-						: 'Manufactured & marketed by Nittyara Crop Solutions, empowering farmers across Maharashtra & India with high-purity crop nutrition and microbial soil care.'; ?>
+						? 'व्हीएफपीसी लिमिटेड (VFPC Limited) द्वारे निर्मित व नित्यारा क्रॉप सोल्युशन्स द्वारे विपणन केलेली उच्च दर्जाची पीक पोषण व सेंद्रिय-जैविक खते.'
+						: 'Manufactured by VFPC Limited & marketed by Nittyara Crop Solutions, empowering farmers across Maharashtra & India with high-purity crop nutrition and microbial soil care.'; ?>
 				</p>
 				<a class="nittyara-btn nittyara-btn-gold" href="<?php echo esc_url( nittyara_brochure_url() ); ?>" target="_blank" rel="noopener" download>
 					&#128196; <?php echo esc_html( nittyara_t( 'download_brochure' ) ); ?>
